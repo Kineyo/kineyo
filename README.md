@@ -1,4 +1,4 @@
-<img width="260" src="ruta/de/tu-imagen.png" alt="Kine Avatar" />
+<img width="260" src="avatar_kine.png" alt="Kine Avatar" />
 
 # Kine (`kineyo`)
 
